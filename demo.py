@@ -1,2 +1,3 @@
-def.display
-print(display)
+def.display():
+print("HAI")
+display()
